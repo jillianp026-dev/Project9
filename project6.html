@@ -21,16 +21,15 @@
         <section>
             <h2>About This Project</h2>
             <p>
-                I explored the Auto MPG dataset (398 car models from 1970 to 1982) with pandas,
-                matplotlib, and seaborn. My question was: <strong>which single feature of a car
-                (its weight, its number of cylinders, or its country of origin) best predicts
-                whether it gets more than 25 MPG?</strong>
+                I used data on 398 cars from 1970 to 1982. I wanted to know: <strong>is weight,
+                number of cylinders, or country of origin the best way to tell if a car
+                gets more than 25 MPG?</strong>
             </p>
             <h3>What I Found</h3>
             <ul>
-                <li>Only 39.8% of the cars get more than 25 MPG, so guessing &ldquo;not efficient&rdquo; for every car is right 60.2% of the time. That was my baseline.</li>
-                <li>The rule &ldquo;4 cylinders = efficient&rdquo; was the most accurate at 84.44%, then weight (82.91%), then origin (74.74%).</li>
-                <li>Combining weight with model year raised the accuracy to 86.48%.</li>
+                <li>Number of cylinders was the best. The rule &ldquo;4 cylinders = efficient&rdquo; was right 84% of the time.</li>
+                <li>Weight was close behind at 83%, and origin was the worst at 75%.</li>
+                <li>Using weight and model year together did even better, at 86%.</li>
             </ul>
         </section>
 
